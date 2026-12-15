@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ion Zaluceanu, Director of Photography</title>
+<meta name="description" content="Ion Zaluceanu is a director of photography based in Chișinău, Moldova: feature films, commercials and music videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..800;1,62..125,300..500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bar:#000;
+    --paper:#E4E6E3;
+    --ink:#1E2226;
+    --mute:#5D646B;
+    --rule:#C3C7C4;
+    --gel:#E39B2D;
+    --measure:68ch;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-size:1.0625rem;line-height:1.55;font-variation-settings:"wdth" 100}
+  a{color:inherit;text-decoration-color:var(--gel);text-decoration-thickness:2px;text-underline-offset:3px}
+  a:hover{color:#000}
+  :focus-visible{outline:3px solid var(--gel);outline-offset:3px}
+  img{display:block;max-width:100%}
+
+  /* ---------- Hero: the frame ---------- */
+  .hero{background:var(--bar);color:#F2F2F0}
+  /* 16:9 frame closing to 2.39:1 scope: each bar = 12.8% of height */
+  .frame{position:relative;aspect-ratio:16/9;max-height:86vh;overflow:hidden;margin-inline:auto}
+  .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .frame::before,.frame::after{content:"";position:absolute;left:0;right:0;height:12.8%;background:var(--bar);z-index:1}
+  .frame::before{top:0}.frame::after{bottom:0}
+  @media (prefers-reduced-motion:no-preference){
+    .frame::before,.frame::after{animation:scope 1.6s cubic-bezier(.65,0,.35,1) .4s both}
+    @keyframes scope{from{height:0}to{height:12.8%}}
+  }
+  .credit{max-width:1180px;margin:0 auto;padding:2.2rem 1.5rem 2.6rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:end}
+  .credit h1{font-weight:300;font-size:clamp(2.6rem,7.5vw,6rem);line-height:.95;letter-spacing:-.01em;font-variation-settings:"wdth" 125}
+  .credit p{margin-top:.8rem;font-size:clamp(1.05rem,1.6vw,1.3rem);color:#B9BDBF;max-width:40ch}
+  .credit p strong{color:#F2F2F0;font-weight:500}
+  .actions{display:flex;gap:.75rem;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.8rem 1.3rem;border:1px solid #F2F2F0;text-decoration:none;font-weight:500;font-variation-settings:"wdth" 110}
+  .btn.primary{background:var(--gel);border-color:var(--gel);color:#000}
+  .btn:hover{background:#F2F2F0;color:#000;border-color:#F2F2F0}
+
+  /* ---------- Sections ---------- */
+  section{max-width:1180px;margin:0 auto;padding:5.5rem 1.5rem 0}
+  h2{font-weight:600;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;font-variation-settings:"wdth" 118;margin-bottom:2rem}
+  .lede{max-width:var(--measure);font-size:1.25rem;line-height:1.5}
+
+  /* Features: posters */
+  .posters{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+  .poster figure{margin:0}
+  .poster img{aspect-ratio:2/3;object-fit:cover;width:100%;background:#000}
+  .poster h3{margin-top:1rem;font-size:1.35rem;font-weight:600;font-variation-settings:"wdth" 112;line-height:1.15}
+  .poster .role{color:var(--ink);font-weight:500}
+  .poster .meta{color:var(--mute);font-size:.95rem}
+  .poster .links{margin-top:.5rem;display:flex;gap:1.1rem;font-size:.95rem;font-weight:500}
+  .poster a.cover{display:block;position:relative}
+  .poster a.cover::after{content:"Watch trailer";position:absolute;left:0;bottom:0;padding:.55rem .9rem;background:var(--gel);color:#000;font-weight:600;font-size:.9rem;opacity:0;transition:opacity .2s}
+  .poster a.cover:hover::after,.poster a.cover:focus-visible::after{opacity:1}
+
+  /* Filmography: the end-credits roll */
+  .roll{background:var(--bar);color:#E9EAE8;margin-top:5.5rem;padding:5.5rem 1.5rem 6rem}
+  .roll h2{text-align:center;margin-bottom:.6rem}
+  .roll .hint{text-align:center;color:#8E9498;margin-bottom:3.5rem}
+  .roll h3{text-align:center;font-weight:400;font-style:italic;color:var(--gel);font-size:1.15rem;margin:3.2rem 0 1.4rem;font-variation-settings:"wdth" 100}
+  .roll ul{list-style:none;max-width:900px;margin:0 auto}
+  .roll li{display:grid;grid-template-columns:1fr 1fr;column-gap:2.5rem;padding:.42rem 0}
+  .roll .r{text-align:right;color:#9DA3A7;font-size:.95rem;padding-top:.15rem}
+  .roll .t{font-weight:500;font-variation-settings:"wdth" 108}
+  .roll .t small{display:block;font-weight:400;color:#9DA3A7;font-size:.9rem;font-variation-settings:"wdth" 100}
+  .roll a{text-decoration-color:rgba(227,155,45,.7)}
+  .roll a:hover{color:#fff}
+
+  /* About */
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem}
+  .about h3{font-size:1.1rem;font-weight:600;margin:0 0 .8rem;font-variation-settings:"wdth" 110}
+  .about .block+.block{margin-top:2.4rem}
+  .about .more{margin-top:1.2rem;max-width:var(--measure)}
+  .about .more+.block{margin-top:2.4rem}
+  .about p{max-width:var(--measure)}
+  .tl{list-style:none;border-left:2px solid var(--rule);padding-left:1.2rem}
+  .tl li{margin-bottom:1rem}
+  .tl span{display:block;color:var(--mute);font-size:.92rem}
+  .skills{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem}
+  .skills li{border:1px solid var(--rule);padding:.35rem .75rem;font-size:.95rem}
+
+  /* Contact */
+  .contact{padding-bottom:6rem}
+  .contact .big{font-size:clamp(1.6rem,4.4vw,3.2rem);font-weight:300;font-variation-settings:"wdth" 120;line-height:1.15;word-break:break-word}
+  .contact dl{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 2rem;margin-top:2.2rem;font-size:1.1rem}
+  .contact dt{color:var(--mute)}
+  footer{border-top:1px solid var(--rule);max-width:1180px;margin:0 auto;padding:1.5rem;color:var(--mute);font-size:.9rem}
+
+  @media (max-width:860px){
+    .credit{grid-template-columns:1fr}
+    .posters{grid-template-columns:1fr;gap:1.6rem}
+    .poster{display:grid;grid-template-columns:38% 1fr;grid-template-rows:auto auto auto 1fr;column-gap:1.1rem;align-items:start;min-width:0}
+    .poster a.cover{grid-row:1 / span 4}
+    .poster h3{margin-top:0}
+    .about{grid-template-columns:1fr;gap:3rem}
+    .roll li{grid-template-columns:1fr;text-align:left;padding:.6rem 0}
+    .roll .r{text-align:left;padding:0}
+    .roll h3{text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="frame"><img id="hero-img" alt=""></div>
+  <div class="credit">
+    <div>
+      <h1 data-text="name"></h1>
+      <p><strong data-text="profession"></strong> <span data-text="tagline"></span></p>
+    </div>
+    <div class="actions">
+      <a class="btn primary" data-mail>Write to me</a>
+      <a class="btn" data-wa>WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="films" aria-labelledby="films-h">
+    <h2 id="films-h">Feature films</h2>
+    <div class="posters" id="posters"></div>
+  </section>
+
+  <div class="roll" id="work" aria-labelledby="work-h">
+    <h2 id="work-h">Filmography</h2>
+    <p class="hint">Titles with a link open the film or video.</p>
+    <div id="roll"></div>
+  </div>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="about">
+      <div>
+        <h2 id="about-h">About</h2>
+        <p class="lede" data-text="about"></p>
+        <p class="more" data-text="about_more"></p>
+        <div class="block">
+          <h3>What I do on set</h3>
+          <ul class="skills" id="skills"></ul>
+        </div>
+      </div>
+      <div>
+        <div class="block" id="teaching-block"><h3>Teaching</h3><ul class="tl" id="teaching"></ul></div>
+        <div class="block" id="education-block"><h3>Education</h3><ul class="tl" id="education"></ul></div>
+        <div class="block"><h3>Languages</h3><p data-text="languages"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Working on a film?</h2>
+    <p class="big"><a data-mail data-text="email"></a></p>
+    <dl>
+      <dt>Phone and WhatsApp</dt><dd><a data-wa data-text="phone"></a></dd>
+      <dt>Instagram</dt><dd><a id="insta"></a></dd>
+      <dt>Based in</dt><dd data-text="based_in"></dd>
+    </dl>
+  </section>
+</main>
+
+<footer><span data-text="name"></span>, director of photography</footer>
+
+<script>
+// The page fills itself from content.json, which is edited in Pages CMS.
+const CATEGORIES = ["Cinema and television", "Commercials", "Music videos and live sessions", "Short and documentary films"];
+
+// Pages CMS stores images as "/img/x.jpg"; make them relative so the page also works offline.
+const src = p => (p || "").replace(/^\/+/, "");
+
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") e.className = v; else e.setAttribute(k, v);
+  }
+  for (const k of kids) if (k != null && k !== "") e.append(k);
+  return e;
+}
+const link = (href, text, label) => href ? el("a", label ? { href, "aria-label": label } : { href }, text) : text;
+
+fetch("content.json", { cache: "no-cache" })
+  .then(r => r.json())
+  .then(c => {
+    document.querySelectorAll("[data-text]").forEach(n => n.textContent = c[n.dataset.text] || "");
+    document.querySelectorAll("[data-mail]").forEach(a => a.href = "mailto:" + c.email);
+    const wa = "https://wa.me/" + String(c.whatsapp || "").replace(/\D/g, "");
+    document.querySelectorAll("[data-wa]").forEach(a => a.href = wa);
+    const insta = document.getElementById("insta");
+    insta.href = "https://www.instagram.com/" + c.instagram + "/";
+    insta.textContent = "@" + c.instagram;
+    const hero = document.getElementById("hero-img");
+    hero.src = src(c.hero_image);
+    hero.alt = c.name + " at work behind the camera";
+    document.title = c.name + ", Director of Photography";
+
+    // Feature films with posters
+    const posters = document.getElementById("posters");
+    for (const f of c.featured || []) {
+      const img = el("img", { src: src(f.poster), alt: f.title + " film poster", loading: "lazy" });
+      const cover = f.trailer ? el("a", { class: "cover", href: f.trailer, "aria-label": "Watch the " + f.title + " trailer" }, img) : img;
+      const links = el("p", { class: "links" });
+      if (f.trailer) links.append(el("a", { href: f.trailer }, "Trailer"));
+      if (f.imdb) links.append(el("a", { href: f.imdb }, "IMDb"));
+      posters.append(el("article", { class: "poster" },
+        cover, el("h3", {}, f.title), el("p", { class: "role" }, f.role),
+        el("p", { class: "meta" }, f.details), links.childNodes.length ? links : null));
+    }
+
+    // Filmography grouped by category, in the order entered
+    const roll = document.getElementById("roll");
+    const cats = [...CATEGORIES, ...new Set((c.filmography || []).map(x => x.category).filter(x => !CATEGORIES.includes(x)))];
+    for (const cat of cats) {
+      const items = (c.filmography || []).filter(x => x.category === cat);
+      if (!items.length) continue;
+      const ul = el("ul");
+      for (const x of items) {
+        const small = el("small", {}, x.details || "");
+        if (x.second_link) small.append(x.details ? ", " : "", el("a", { href: x.second_link }, "second video"));
+        ul.append(el("li", {}, el("span", { class: "r" }, x.role),
+          el("span", { class: "t" }, link(x.link, x.title), small)));
+      }
+      roll.append(el("h3", {}, cat), ul);
+    }
+
+    const fill = (id, arr, make) => {
+      const box = document.getElementById(id);
+      (arr || []).forEach(x => box.append(make(x)));
+      if (!(arr || []).length && document.getElementById(id + "-block")) document.getElementById(id + "-block").remove();
+    };
+    fill("skills", c.skills, s => el("li", {}, s));
+    fill("teaching", c.teaching, t => el("li", {}, t.title, el("span", {}, t.place)));
+    fill("education", c.education, t => el("li", {}, t.title, el("span", {}, t.place)));
+  });
+</script>
+</body>
+</html>

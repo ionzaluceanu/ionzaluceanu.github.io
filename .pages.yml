@@ -1,0 +1,148 @@
+# Pagina de administrare (Pages CMS): ce câmpuri vede Ion când modifică site-ul.
+media:
+  input: img
+  output: /img
+
+content:
+  - name: site
+    label: Site-ul meu
+    type: file
+    path: content.json
+    fields:
+      - name: name
+        label: Numele
+        type: string
+        required: true
+      - name: profession
+        label: Profesia (sus, îngroșat)
+        type: string
+      - name: tagline
+        label: Fraza de sub nume
+        type: text
+      - name: hero_image
+        label: Poza mare de sus
+        type: image
+        description: O poză lată, orizontală.
+
+      - name: email
+        label: E-mail
+        type: string
+        required: true
+      - name: phone
+        label: Telefon (cum se afișează)
+        type: string
+        description: De exemplu +373 60 981 662
+      - name: whatsapp
+        label: Număr WhatsApp (doar cifre, fără +)
+        type: string
+        description: De exemplu 37360981662
+      - name: instagram
+        label: Instagram (fără @)
+        type: string
+      - name: based_in
+        label: Orașul
+        type: string
+
+      - name: featured
+        label: Filme cu afiș (secțiunea „Feature films”)
+        description: Ordinea de aici este ordinea de pe site. Cele mai bune 3 arată cel mai bine.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Titlul filmului
+            type: string
+            required: true
+          - name: role
+            label: Rolul meu
+            type: string
+            default: Director of photography
+          - name: details
+            label: Regizor și an
+            type: string
+            description: De exemplu „Directed by Ion Borș, 2026.”
+          - name: poster
+            label: Afiș (vertical)
+            type: image
+          - name: trailer
+            label: Link trailer (YouTube / Vimeo)
+            type: string
+          - name: imdb
+            label: Link IMDb (poate rămâne gol)
+            type: string
+
+      - name: filmography
+        label: Filmografie
+        description: Fiecare rând este o lucrare. Pe site se grupează după categorie, în ordinea de aici (puneți cele noi sus).
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} ({category})"
+        fields:
+          - name: category
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values:
+                - Cinema and television
+                - Commercials
+                - Music videos and live sessions
+                - Short and documentary films
+          - name: role
+            label: Rolul meu
+            type: string
+            default: Director of photography
+          - name: title
+            label: Titlul
+            type: string
+            required: true
+          - name: details
+            label: Detalii (regizor, client, an)
+            type: string
+          - name: link
+            label: Link video (poate rămâne gol)
+            type: string
+          - name: second_link
+            label: Al doilea video (poate rămâne gol)
+            type: string
+
+      - name: about
+        label: Despre mine (paragraful mare)
+        type: text
+      - name: about_more
+        label: Despre mine (al doilea paragraf)
+        type: text
+      - name: skills
+        label: Ce știu să fac
+        type: string
+        list: true
+      - name: teaching
+        label: Predare
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Funcția
+            type: string
+          - name: place
+            label: Locul și anii
+            type: string
+      - name: education
+        label: Studii
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Ce am studiat
+            type: string
+          - name: place
+            label: Unde și anii
+            type: string
+      - name: languages
+        label: Limbi
+        type: string
