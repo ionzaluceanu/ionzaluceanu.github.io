@@ -1,6 +1,6 @@
 {
   "name": "Ion Zaluceanu",
-  "profession": "Director of photography.",
+  "profession": "Director of photography",
   "tagline": "Feature films, commercials and music videos, from Chișinău to wherever the story is.",
   "hero_image": "/img/ion.jpg",
   "email": "zaluceanu2015@gmail.com",
@@ -22,8 +22,7 @@
       "role": "Director of photography",
       "details": "Directed by Ioane Bobeică, 2025.",
       "poster": "/img/paduri.jpg",
-      "trailer": "https://www.youtube.com/watch?v=iEpb7ZD5IzA",
-      "imdb": ""
+      "trailer": "https://www.youtube.com/watch?v=iEpb7ZD5IzA"
     },
     {
       "title": "The Tournament",
@@ -35,44 +34,196 @@
     }
   ],
   "filmography": [
-    { "category": "Cinema and television", "role": "Gaffer", "title": "Blestemul Mariei Drăgan", "details": "Feature, directed by Călin Laur, 2025", "link": "", "second_link": "" },
-    { "category": "Cinema and television", "role": "Gaffer", "title": "Два старика на миллион", "details": "TV series, 5 episodes, directed by Pavel Nasalciuc, 2025", "link": "", "second_link": "" },
-    { "category": "Cinema and television", "role": "Director of photography", "title": "Născut în Moldova, MegaMix Show", "details": "TV show, edition 1, 2025", "link": "", "second_link": "" },
-    { "category": "Cinema and television", "role": "Director of photography", "title": "Unde valurile tac", "details": "Feature, directed by Radion Bradu, 2023", "link": "", "second_link": "" },
-
-    { "category": "Commercials", "role": "Director of photography", "title": "MICB Mobile Banking", "details": "Moldindconbank, 2026", "link": "https://www.youtube.com/watch?v=pii-rG7k2Fs", "second_link": "" },
-    { "category": "Commercials", "role": "Gaffer", "title": "Moldcell", "details": "2026", "link": "https://vimeo.com/1194298529", "second_link": "" },
-    { "category": "Commercials", "role": "Director of photography", "title": "Victoriabank", "details": "2025", "link": "https://www.youtube.com/watch?v=n1g2yTd5QfE", "second_link": "https://www.youtube.com/watch?v=ZTatd0L0fBo" },
-    { "category": "Commercials", "role": "Director of photography", "title": "Linella, Produs Acasă", "details": "2025", "link": "https://www.youtube.com/watch?v=Scl9jjcqu0w", "second_link": "" },
-    { "category": "Commercials", "role": "Director of photography", "title": "UNFPA, 30 years in Moldova", "details": "Social campaign, 2025", "link": "https://www.youtube.com/watch?v=Qt383vJYZn0", "second_link": "" },
-    { "category": "Commercials", "role": "Gaffer", "title": "Orange Moldova", "details": "2025", "link": "https://vimeo.com/1194298073", "second_link": "https://vimeo.com/1194297854" },
-
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Tosh, Macarena", "details": "2026", "link": "https://www.youtube.com/watch?v=8wpgxjxGe_Y", "second_link": "" },
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Tosh, Adrenalina", "details": "Live session, 2026", "link": "https://www.youtube.com/watch?v=Ra6NQBx_Etw", "second_link": "" },
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Tosh, De tine", "details": "Live session, 2026", "link": "https://www.youtube.com/watch?v=-wgYEJBFyp8", "second_link": "" },
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Magnat & Feoctist feat. Irina Rimes, 5 Chiperi", "details": "2025", "link": "https://www.youtube.com/watch?v=L6KfJKITDRE", "second_link": "" },
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Magnat & Feoctist, Lasă-mă Mândruțo", "details": "2025", "link": "https://www.youtube.com/watch?v=unWLzr0sSOE", "second_link": "" },
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Ana Bumbu, Zbori", "details": "2025", "link": "https://www.youtube.com/watch?v=2nPsMMivtcQ", "second_link": "" },
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Kapushon x Valera Leovskii, Da, Tată", "details": "2024", "link": "https://www.youtube.com/watch?v=dE5dkbHvJ0g", "second_link": "" },
-    { "category": "Music videos and live sessions", "role": "Director of photography", "title": "Eugen Anghel, Fata TOP", "details": "2024", "link": "https://www.youtube.com/watch?v=NlWQyYe7xqo", "second_link": "" },
-
-    { "category": "Short and documentary films", "role": "Director of photography", "title": "Fenomenul", "details": "Directed by Vitalie Popescu, 2023", "link": "", "second_link": "" },
-    { "category": "Short and documentary films", "role": "Director of photography", "title": "Adriana", "details": "Directed by Liviu Rotaru, with the Konrad Adenauer Foundation, 2023", "link": "", "second_link": "" },
-    { "category": "Short and documentary films", "role": "Director of photography", "title": "Vestea proastă", "details": "Directed by Liviu Rotaru, with the Swiss Cooperation Office, 2023", "link": "https://www.youtube.com/watch?v=-BYsN2lZxtQ", "second_link": "" },
-    { "category": "Short and documentary films", "role": "Director of photography", "title": "Ilohilik", "details": "Documentary, directed by Reihan Botezatu, Pearl of the Silk Road Film Festival, 2022", "link": "", "second_link": "" },
-    { "category": "Short and documentary films", "role": "Director of photography", "title": "Sub stele", "details": "Directed by Daniel Țîcu, 2022", "link": "", "second_link": "" }
+    {
+      "category": "Cinema and television",
+      "role": "Gaffer",
+      "title": "Blestemul Mariei Drăgan",
+      "details": "Feature, directed by Călin Laur, 2025"
+    },
+    {
+      "category": "Cinema and television",
+      "role": "Gaffer",
+      "title": "Два старика на миллион",
+      "details": "TV series, 5 episodes, directed by Pavel Nasalciuc, 2025"
+    },
+    {
+      "category": "Cinema and television",
+      "role": "Director of photography",
+      "title": "Născut în Moldova, MegaMix Show",
+      "details": "TV show, edition 1, 2025"
+    },
+    {
+      "category": "Cinema and television",
+      "role": "Director of photography",
+      "title": "Unde valurile tac",
+      "details": "Feature, directed by Radion Bradu, 2023"
+    },
+    {
+      "category": "Commercials",
+      "role": "Director of photography",
+      "title": "MICB Mobile Banking",
+      "details": "Moldindconbank, 2026",
+      "link": "https://www.youtube.com/watch?v=pii-rG7k2Fs"
+    },
+    {
+      "category": "Commercials",
+      "role": "Gaffer",
+      "title": "Moldcell",
+      "details": "2026",
+      "link": "https://vimeo.com/1194298529"
+    },
+    {
+      "category": "Commercials",
+      "role": "Director of photography",
+      "title": "Victoriabank",
+      "details": "2025",
+      "link": "https://www.youtube.com/watch?v=n1g2yTd5QfE",
+      "second_link": "https://www.youtube.com/watch?v=ZTatd0L0fBo"
+    },
+    {
+      "category": "Commercials",
+      "role": "Director of photography",
+      "title": "Linella, Produs Acasă",
+      "details": "2025",
+      "link": "https://www.youtube.com/watch?v=Scl9jjcqu0w"
+    },
+    {
+      "category": "Commercials",
+      "role": "Director of photography",
+      "title": "UNFPA, 30 years in Moldova",
+      "details": "Social campaign, 2025",
+      "link": "https://www.youtube.com/watch?v=Qt383vJYZn0"
+    },
+    {
+      "category": "Commercials",
+      "role": "Gaffer",
+      "title": "Orange Moldova",
+      "details": "2025",
+      "link": "https://vimeo.com/1194298073",
+      "second_link": "https://vimeo.com/1194297854"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Tosh, Macarena",
+      "details": "2026",
+      "link": "https://www.youtube.com/watch?v=8wpgxjxGe_Y"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Tosh, Adrenalina",
+      "details": "Live session, 2026",
+      "link": "https://www.youtube.com/watch?v=Ra6NQBx_Etw"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Tosh, De tine",
+      "details": "Live session, 2026",
+      "link": "https://www.youtube.com/watch?v=-wgYEJBFyp8"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Magnat & Feoctist feat. Irina Rimes, 5 Chiperi",
+      "details": "2025",
+      "link": "https://www.youtube.com/watch?v=L6KfJKITDRE"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Magnat & Feoctist, Lasă-mă Mândruțo",
+      "details": "2025",
+      "link": "https://www.youtube.com/watch?v=unWLzr0sSOE"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Ana Bumbu, Zbori",
+      "details": "2025",
+      "link": "https://www.youtube.com/watch?v=2nPsMMivtcQ"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Kapushon x Valera Leovskii, Da, Tată",
+      "details": "2024",
+      "link": "https://www.youtube.com/watch?v=dE5dkbHvJ0g"
+    },
+    {
+      "category": "Music videos and live sessions",
+      "role": "Director of photography",
+      "title": "Eugen Anghel, Fata TOP",
+      "details": "2024",
+      "link": "https://www.youtube.com/watch?v=NlWQyYe7xqo"
+    },
+    {
+      "category": "Short and documentary films",
+      "role": "Director of photography",
+      "title": "Fenomenul",
+      "details": "Directed by Vitalie Popescu, 2023"
+    },
+    {
+      "category": "Short and documentary films",
+      "role": "Director of photography",
+      "title": "Adriana",
+      "details": "Directed by Liviu Rotaru, with the Konrad Adenauer Foundation, 2023"
+    },
+    {
+      "category": "Short and documentary films",
+      "role": "Director of photography",
+      "title": "Vestea proastă",
+      "details": "Directed by Liviu Rotaru, with the Swiss Cooperation Office, 2023",
+      "link": "https://www.youtube.com/watch?v=-BYsN2lZxtQ"
+    },
+    {
+      "category": "Short and documentary films",
+      "role": "Director of photography",
+      "title": "Ilohilik",
+      "details": "Documentary, directed by Reihan Botezatu, Pearl of the Silk Road Film Festival, 2022"
+    },
+    {
+      "category": "Short and documentary films",
+      "role": "Director of photography",
+      "title": "Sub stele",
+      "details": "Directed by Daniel Țîcu, 2022"
+    }
   ],
   "about": "I build the look of a film from the first sketch to the final grade: light, camera, composition and colour working for the story. Before the camera I trained as a painter, and I still draw concept art for film and video games.",
   "about_more": "I teach cinematography at the Academy of Music, Theatre and Fine Arts in Chișinău, and I'm open to international productions.",
-  "skills": ["Cinematography", "Lighting design", "Camera operation", "Gaffer", "Colour grading", "Concept art", "Photo and video editing"],
+  "skills": [
+    "Cinematography",
+    "Lighting design",
+    "Camera operation",
+    "Gaffer",
+    "Colour grading",
+    "Concept art",
+    "Photo and video editing"
+  ],
   "teaching": [
-    { "title": "Teaching assistant, Cinematography (Film & TV)", "place": "Academy of Music, Theatre and Fine Arts, Chișinău" }
+    {
+      "title": "Teaching assistant, Cinematography (Film & TV)",
+      "place": "Academy of Music, Theatre and Fine Arts, Chișinău"
+    }
   ],
   "education": [
-    { "title": "Psycho-pedagogical training", "place": "Moldova State University, 2026 to now" },
-    { "title": "MA, Documentary film directing", "place": "Academy of Music, Theatre and Fine Arts, 2024 to 2026" },
-    { "title": "BA, Director of photography", "place": "Academy of Music, Theatre and Fine Arts, 2020 to 2024" },
-    { "title": "Painting", "place": "College of Fine Arts „Alexandru Plămădeală”, 2016 to 2020" }
+    {
+      "title": "Psycho-pedagogical training",
+      "place": "Moldova State University, 2026 to now"
+    },
+    {
+      "title": "MA, Documentary film directing",
+      "place": "Academy of Music, Theatre and Fine Arts, 2024 to 2026"
+    },
+    {
+      "title": "BA, Director of photography",
+      "place": "Academy of Music, Theatre and Fine Arts, 2020 to 2024"
+    },
+    {
+      "title": "Painting",
+      "place": "College of Fine Arts „Alexandru Plămădeală”, 2016 to 2020"
+    }
   ],
   "languages": "Romanian (native), Russian, English (basic)"
 }
