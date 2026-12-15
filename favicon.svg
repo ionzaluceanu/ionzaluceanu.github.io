@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Viewfinder: amber corner marks around a 2.39:1 cinema frame -->
+  <rect width="64" height="64" rx="12" fill="#000"/>
+  <g fill="none" stroke="#E39B2D" stroke-width="5" stroke-linecap="square">
+    <path d="M9 21V9h12M43 9h12v12M55 43v12H43M21 55H9V43"/>
+  </g>
+  <rect x="17" y="25.5" width="30" height="13" rx="1.5" fill="#F2F2F0"/>
+</svg>
