@@ -50,6 +50,20 @@
   .btn.primary{background:var(--gel);border-color:var(--gel);color:#000}
   .btn:hover{background:#F2F2F0;color:#000;border-color:#F2F2F0}
 
+  /* ---------- Showreel: the screening ---------- */
+  .reel{background:var(--bar);color:#F2F2F0;padding:1rem 1.5rem 5rem;scroll-margin-top:1rem}
+  .reel-in{max-width:1180px;margin:0 auto}
+  .reel-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-top:1px solid #2A2E31;padding-top:1.4rem;margin-bottom:1.4rem}
+  .reel-head h2{margin:0;color:#F2F2F0}
+  .reel-head span{color:#8E9498;font-size:.95rem}
+  .player{position:relative;aspect-ratio:16/9;background:#000}
+  .player video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+  .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:1rem;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55));border:0;cursor:pointer;color:#F2F2F0;font:inherit;font-weight:500;font-size:1.1rem;font-variation-settings:"wdth" 110}
+  .play i{width:5.2rem;height:5.2rem;border-radius:50%;background:var(--gel);display:grid;place-items:center;transition:transform .25s}
+  .play i::after{content:"";border-left:1.35rem solid #000;border-top:.85rem solid transparent;border-bottom:.85rem solid transparent;margin-left:.35rem}
+  .play:hover i,.play:focus-visible i{transform:scale(1.08)}
+  .player.on .play{display:none}
+
   /* ---------- Sections ---------- */
   section{max-width:1180px;margin:0 auto;padding:5.5rem 1.5rem 0}
   h2{font-weight:600;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;font-variation-settings:"wdth" 118;margin-bottom:2rem}
@@ -123,11 +137,22 @@
       <p><strong data-text="profession"></strong> <span data-text="tagline"></span></p>
     </div>
     <div class="actions">
+      <a class="btn" href="#reel" id="reel-btn">Showreel</a>
       <a class="btn primary" data-mail>Write to me</a>
       <a class="btn" data-wa>WhatsApp</a>
     </div>
   </div>
 </header>
+
+<div class="reel" id="reel" aria-labelledby="reel-h">
+  <div class="reel-in">
+    <div class="reel-head"><h2 id="reel-h">Showreel</h2><span data-text="showreel_note"></span></div>
+    <div class="player" id="player">
+      <video id="reel-video" preload="none" playsinline></video>
+      <button class="play" id="reel-play" type="button" aria-label="Play the showreel"><i></i>Play showreel</button>
+    </div>
+  </div>
+</div>
 
 <main>
   <section id="films" aria-labelledby="films-h">
@@ -204,6 +229,21 @@ fetch("content.json", { cache: "no-cache" })
     hero.src = src(c.hero_image);
     hero.alt = c.name + " at work behind the camera";
     document.title = c.name + ", Director of Photography";
+
+    // Showreel: the poster shows first; the video loads only when someone presses play.
+    if (c.showreel) {
+      const v = document.getElementById("reel-video");
+      v.src = src(c.showreel);
+      if (c.showreel_poster) v.poster = src(c.showreel_poster);
+      document.getElementById("reel-play").addEventListener("click", () => {
+        document.getElementById("player").classList.add("on");
+        v.controls = true;
+        v.play();
+      });
+    } else {
+      document.getElementById("reel").remove();
+      document.getElementById("reel-btn").remove();
+    }
 
     // Feature films with posters
     const posters = document.getElementById("posters");

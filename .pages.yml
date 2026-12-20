@@ -23,6 +23,18 @@ content:
         label: Poza mare de sus
         type: image
         description: O poză lată, orizontală.
+      - name: showreel
+        label: Showreel (calea spre video)
+        type: string
+        description: Lăsați /video/showreel.mp4. Un showreel nou îl schimbă Claude (fișierul video e prea mare pentru încărcare aici). Gol = secțiunea dispare.
+      - name: showreel_poster
+        label: Showreel, imaginea de copertă
+        type: image
+        description: Un cadru orizontal 16:9 din showreel.
+      - name: showreel_note
+        label: Showreel, textul mic din dreapta
+        type: string
+        description: De exemplu „2025–2026, 1 min”.
 
       - name: email
         label: E-mail
